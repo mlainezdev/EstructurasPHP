@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios de Lógica PHP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ejercicios de Lógica PHP</h1>
+            <p>Resuelve los problemas de programación de forma interactiva</p>
+        </header>
+
+        <nav class="exercise-nav">
+            <button class="nav-btn active" onclick="showExercise(1)">Lista Invertida</button>
+            <button class="nav-btn" onclick="showExercise(2)">Suma Pares</button>
+            <button class="nav-btn" onclick="showExercise(3)">Frecuencia</button>
+            <button class="nav-btn" onclick="showExercise(4)">Pirámide</button>
+        </nav>
+
+        <!-- Ejercicio 1: Lista Invertida -->
+        <div id="exercise1" class="exercise-container active">
+            <div class="exercise-header">
+                <h2>Problema de Lista Invertida</h2>
+                <p>Invierte el orden de los elementos en un array de números</p>
+            </div>
+            
+            <div class="input-section">
+                <label for="array1">Ingresa números separados por comas:</label>
+                <input type="text" id="array1" placeholder="Ej: 1,2,3,4,5" value="1,2,3,4,5">
+                <button onclick="executeExercise1()">Invertir Array</button>
+            </div>
+            
+            <div class="result-section">
+                <h3>Resultado:</h3>
+                <div id="result1" class="result-box"></div>
+            </div>
+        </div>
+
+        <!-- Ejercicio 2: Suma de Números Pares -->
+        <div id="exercise2" class="exercise-container">
+            <div class="exercise-header">
+                <h2>Problema de Suma de Números Pares</h2>
+                <p>Suma todos los números pares en un array de enteros</p>
+            </div>
+            
+            <div class="input-section">
+                <label for="array2">Ingresa números enteros separados por comas:</label>
+                <input type="text" id="array2" placeholder="Ej: 1,2,3,4,5,6,7,8" value="1,2,3,4,5,6,7,8">
+                <button onclick="executeExercise2()">Sumar Pares</button>
+            </div>
+            
+            <div class="result-section">
+                <h3>Resultado:</h3>
+                <div id="result2" class="result-box"></div>
+            </div>
+        </div>
+
+        <!-- Ejercicio 3: Frecuencia de Caracteres -->
+        <div id="exercise3" class="exercise-container">
+            <div class="exercise-header">
+                <h2>Problema de Frecuencia de Caracteres</h2>
+                <p>Cuenta la frecuencia de cada carácter en una cadena de texto</p>
+            </div>
+            
+            <div class="input-section">
+                <label for="text3">Ingresa un texto:</label>
+                <input type="text" id="text3" placeholder="Ej: programacion" value="programacion">
+                <button onclick="executeExercise3()">Analizar Frecuencia</button>
+            </div>
+            
+            <div class="result-section">
+                <h3>Resultado:</h3>
+                <div id="result3" class="result-box"></div>
+            </div>
+        </div>
+
+        <!-- Ejercicio 4: Bucle Anidado (Pirámide) -->
+        <div id="exercise4" class="exercise-container">
+            <div class="exercise-header">
+                <h2>Problema de Bucle Anidado</h2>
+                <p>Genera un patrón de asteriscos en forma de pirámide</p>
+            </div>
+            
+            <div class="input-section">
+                <label for="height4">Altura de la pirámide:</label>
+                <input type="number" id="height4" placeholder="Ej: 5" value="5" min="1" max="10">
+                <button onclick="executeExercise4()">Generar Pirámide</button>
+            </div>
+            
+            <div class="result-section">
+                <h3>Resultado:</h3>
+                <div id="result4" class="result-box pyramid-result"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
